@@ -6,8 +6,8 @@ It ingests post-hoc session artifacts, stores normalized events in local SQLite,
 
 ## Current Status
 
-- Public release: `v0.1.0`
-- Current `main`: includes early v0.2 CLI inspection and sanitized Claude/Codex export adapter work
+- Public release: `v0.2.0`
+- Current `main`: includes CLI inspection and sanitized Claude/Codex export adapter work
 - Runtime model: local CLI, local SQLite, stdout reports
 - Native Claude/Codex transcript parsing: planned, not implemented
 
@@ -21,5 +21,5 @@ It ingests post-hoc session artifacts, stores normalized events in local SQLite,
 ## Repository
 
 - Repo: https://github.com/DevenDucommun/agentops-workbench
-- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.1.0
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.2.0
 - README: https://github.com/DevenDucommun/agentops-workbench#readme
