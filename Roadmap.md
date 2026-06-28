@@ -11,18 +11,31 @@
 - Session listing and inspection commands
 - Sanitized AgentOps JSONL export adapters for PAI, Claude Code, and Codex
 - Native Codex `codex exec --json` adapter
+- Native Claude Code `stream-json` adapter
 - Usage metadata reporting
 - Native Claude/Codex adapter research
 - Local dashboard foundation backed by SQLite
 - Dashboard MCP/tool usage map
+- Dashboard session search and adapter filtering
 - Release archive smoke automation
+- Package dry-run smoke
 
 ## Next Candidates
 
-- Claude Code stream JSON native adapter
 - Dashboard drilldowns beyond the first tool map
 - More risk/evidence rules
-- Install/package strategy beyond fresh clone and source archive
+- Publish decision for npm source package
+- Bun standalone binary spike
+
+## v0.5 Complete
+
+Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.5.0
+
+Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/3
+
+- https://github.com/DevenDucommun/agentops-workbench/issues/30
+- https://github.com/DevenDucommun/agentops-workbench/issues/31
+- https://github.com/DevenDucommun/agentops-workbench/issues/32
 
 ## v0.4 Complete
 

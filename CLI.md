@@ -19,9 +19,11 @@ bun install --frozen-lockfile
 
 ```bash
 ./bin/agentops adapters
+./bin/agentops adapters --input ./fixtures/claude-code-stream-session.jsonl
 ./bin/agentops adapters --input ./fixtures/codex-session.jsonl
 ./bin/agentops adapters --input ./fixtures/codex-exec-session.jsonl
 ./bin/agentops ingest ./fixtures/sample-session.jsonl
+./bin/agentops ingest ./fixtures/claude-code-stream-session.jsonl
 ./bin/agentops ingest ./fixtures/codex-exec-session.jsonl
 ./bin/agentops sessions
 ./bin/agentops inspect --session latest
@@ -39,9 +41,15 @@ The dashboard is local-only, defaults to `http://127.0.0.1:4927`, and reads from
 Release archive sanity check after a GitHub release:
 
 ```bash
-bun ./scripts/smoke-release-archive.ts v0.4.0
+bun ./scripts/smoke-release-archive.ts v0.5.0
 ```
 
 Source archives do not include `.git`, so repo-aware reports remain a git-checkout workflow.
+
+Package dry-run smoke:
+
+```bash
+bun run smoke:package
+```
 
 Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/CLI.md
