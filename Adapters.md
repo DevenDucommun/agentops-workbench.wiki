@@ -20,7 +20,7 @@ Native Claude Code runtime parsing is planned, but not implemented yet.
 Current research recommendation:
 
 - Codex native target: `codex exec --json` captured JSONL. Status: implemented.
-- Claude Code native target: `claude -p --output-format stream-json` captured JSONL.
+- Claude Code native target: synthetic `claude -p --output-format stream-json --verbose` captured JSONL.
 - Hook-based capture stays future work because it requires user trust review and active instrumentation.
 - Raw local transcript-file parsing stays experimental until synthetic fixtures and redaction checks prove it is safe.
 

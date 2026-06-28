@@ -36,4 +36,12 @@ The GitHub report format is stdout-only. It does not post comments.
 
 The dashboard is local-only, defaults to `http://127.0.0.1:4927`, and reads from the same SQLite store as the CLI.
 
+Release archive sanity check after a GitHub release:
+
+```bash
+bun ./scripts/smoke-release-archive.ts v0.4.0
+```
+
+Source archives do not include `.git`, so repo-aware reports remain a git-checkout workflow.
+
 Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/CLI.md

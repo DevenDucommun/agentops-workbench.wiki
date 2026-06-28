@@ -14,22 +14,26 @@
 - Usage metadata reporting
 - Native Claude/Codex adapter research
 - Local dashboard foundation backed by SQLite
+- Dashboard MCP/tool usage map
+- Release archive smoke automation
 
 ## Next Candidates
 
 - Claude Code stream JSON native adapter
-- Dashboard drilldowns and MCP/tool usage map
+- Dashboard drilldowns beyond the first tool map
 - More risk/evidence rules
-- Better release packaging
+- Install/package strategy beyond fresh clone and source archive
 
-## v0.4 In Progress
+## v0.4 Complete
+
+Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.4.0
 
 Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/2
 
-- Complete: https://github.com/DevenDucommun/agentops-workbench/issues/24
-- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/23
-- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/25
-- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/26
+- https://github.com/DevenDucommun/agentops-workbench/issues/23
+- https://github.com/DevenDucommun/agentops-workbench/issues/24
+- https://github.com/DevenDucommun/agentops-workbench/issues/25
+- https://github.com/DevenDucommun/agentops-workbench/issues/26
 
 ## v0.3 Complete
 
