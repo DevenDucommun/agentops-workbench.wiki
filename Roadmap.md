@@ -4,10 +4,11 @@ Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/mai
 
 ## Current Status
 
-- Current public release: `v0.5.0`
+- Current public release: `v0.6.0`
 - Local CLI ingestion, SQLite storage, session inspection, reports, repo reports, dashboard, public-readiness scan, CI, and release smoke automation are implemented.
 - Native Codex `codex exec --json` ingestion is implemented.
 - Native Claude Code `stream-json` ingestion is implemented.
+- Dashboard Markdown report export and specific evidence-claim checks are implemented.
 - PAI/KAI support is post-hoc and artifact-based. AgentOps does not read private PAI memory stores.
 - Raw Claude Code transcript-file parsing remains out of scope.
 
@@ -31,15 +32,16 @@ Public contract candidates for 1.0:
 
 - Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/7
 - Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/37
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.6.0
+- Status: complete
 
-Scope:
+Delivered:
 
 - safe capture guide for Claude Code, Codex, and PAI/KAI-style post-hoc artifacts
 - dashboard Markdown report export
 - stronger checks for claimed tests, lint, typecheck, or build success without matching command evidence
-- report grouping improvements
-- generated-file and retry/loop detector decision
-- planning docs synchronized with the current public product
+- risk flags grouped by severity in Markdown reports
+- generated-file and retry/loop detector decision documented for v0.7 fixture hardening
 
 ### v0.7.0: Adapter, Privacy, And Config Hardening
 
