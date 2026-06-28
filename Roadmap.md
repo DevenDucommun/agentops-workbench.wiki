@@ -20,6 +20,18 @@
 - More risk/evidence rules
 - Better release packaging
 
+## v0.3 Planning
+
+Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/1
+
+Initial issues:
+
+- https://github.com/DevenDucommun/agentops-workbench/issues/14
+- https://github.com/DevenDucommun/agentops-workbench/issues/15
+- https://github.com/DevenDucommun/agentops-workbench/issues/16
+- https://github.com/DevenDucommun/agentops-workbench/issues/17
+- https://github.com/DevenDucommun/agentops-workbench/issues/18
+
 ## Non-Goals For Current Releases
 
 - Hosted SaaS
