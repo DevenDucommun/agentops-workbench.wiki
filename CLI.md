@@ -12,6 +12,7 @@ bun install --frozen-lockfile
 ./bin/agentops sessions
 ./bin/agentops inspect --session latest
 ./bin/agentops report --session latest > report.md
+./bin/agentops dashboard
 ```
 
 ## Common Commands
@@ -25,9 +26,12 @@ bun install --frozen-lockfile
 ./bin/agentops report --session latest > report.md
 ./bin/agentops repo-report --session latest > repo-report.md
 ./bin/agentops repo-report --session latest --format github > pr-comment.md
+./bin/agentops dashboard --check
 ./bin/agentops scan-publication
 ```
 
 The GitHub report format is stdout-only. It does not post comments.
+
+The dashboard is local-only, defaults to `http://127.0.0.1:4927`, and reads from the same SQLite store as the CLI.
 
 Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/CLI.md
