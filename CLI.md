@@ -1,0 +1,33 @@
+# CLI
+
+AgentOps Workbench is local-first. Commands read session artifacts from disk, store normalized data in SQLite, and write reports to stdout.
+
+## Quickstart
+
+```bash
+git clone https://github.com/DevenDucommun/agentops-workbench.git
+cd agentops-workbench
+bun install --frozen-lockfile
+./bin/agentops ingest ./fixtures/sample-session.jsonl
+./bin/agentops sessions
+./bin/agentops inspect --session latest
+./bin/agentops report --session latest > report.md
+```
+
+## Common Commands
+
+```bash
+./bin/agentops adapters
+./bin/agentops adapters --input ./fixtures/codex-session.jsonl
+./bin/agentops ingest ./fixtures/sample-session.jsonl
+./bin/agentops sessions
+./bin/agentops inspect --session latest
+./bin/agentops report --session latest > report.md
+./bin/agentops repo-report --session latest > repo-report.md
+./bin/agentops repo-report --session latest --format github > pr-comment.md
+./bin/agentops scan-publication
+```
+
+The GitHub report format is stdout-only. It does not post comments.
+
+Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/CLI.md
