@@ -8,16 +8,18 @@ AgentOps uses adapters to normalize source artifacts into the shared `agentops.e
 - `pai-export-jsonl`: sanitized PAI/KAI-style AgentOps JSONL export
 - `claude-code-jsonl`: sanitized Claude Code AgentOps JSONL export
 - `codex-jsonl`: sanitized Codex AgentOps JSONL export
+- `codex-exec-jsonl`: native `codex exec --json` JSONL stream
 
 ## Important Boundary
 
-Claude Code and Codex support currently means normalized, sanitized AgentOps JSONL exports.
+Claude Code support currently means normalized, sanitized AgentOps JSONL exports.
+Codex supports both sanitized exports and native `codex exec --json` captures.
 
-Native runtime parsing is planned, but not implemented yet.
+Native Claude Code runtime parsing is planned, but not implemented yet.
 
 Current research recommendation:
 
-- Codex native target: `codex exec --json` captured JSONL.
+- Codex native target: `codex exec --json` captured JSONL. Status: implemented.
 - Claude Code native target: `claude -p --output-format stream-json` captured JSONL.
 - Hook-based capture stays future work because it requires user trust review and active instrumentation.
 - Raw local transcript-file parsing stays experimental until synthetic fixtures and redaction checks prove it is safe.
@@ -27,6 +29,7 @@ Current research recommendation:
 ```bash
 ./bin/agentops adapters
 ./bin/agentops adapters --input ./fixtures/codex-session.jsonl
+./bin/agentops adapters --input ./fixtures/codex-exec-session.jsonl
 ```
 
 Canonical repo docs:

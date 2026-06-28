@@ -10,17 +10,26 @@
 - GitHub-ready PR comment Markdown
 - Session listing and inspection commands
 - Sanitized AgentOps JSONL export adapters for PAI, Claude Code, and Codex
+- Native Codex `codex exec --json` adapter
 - Usage metadata reporting
 - Native Claude/Codex adapter research
 - Local dashboard foundation backed by SQLite
 
 ## Next Candidates
 
-- Codex `codex exec --json` native adapter
 - Claude Code stream JSON native adapter
 - Dashboard drilldowns and MCP/tool usage map
 - More risk/evidence rules
 - Better release packaging
+
+## v0.4 In Progress
+
+Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/2
+
+- Complete: https://github.com/DevenDucommun/agentops-workbench/issues/24
+- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/23
+- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/25
+- Remaining: https://github.com/DevenDucommun/agentops-workbench/issues/26
 
 ## v0.3 Complete
 

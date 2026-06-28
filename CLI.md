@@ -20,7 +20,9 @@ bun install --frozen-lockfile
 ```bash
 ./bin/agentops adapters
 ./bin/agentops adapters --input ./fixtures/codex-session.jsonl
+./bin/agentops adapters --input ./fixtures/codex-exec-session.jsonl
 ./bin/agentops ingest ./fixtures/sample-session.jsonl
+./bin/agentops ingest ./fixtures/codex-exec-session.jsonl
 ./bin/agentops sessions
 ./bin/agentops inspect --session latest
 ./bin/agentops report --session latest > report.md
