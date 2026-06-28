@@ -6,8 +6,8 @@ It ingests post-hoc session artifacts, stores normalized events in local SQLite,
 
 ## Current Status
 
-- Public release: `v0.6.0`
-- Current `main`: includes CLI inspection, sanitized Claude/Codex export adapter work, native Codex exec ingestion, native Claude Code stream ingestion, usage metadata, dashboard filtering/tool mapping, dashboard Markdown report export, stronger evidence-claim checks, release archive smoke automation, and package dry-run smoke
+- Public release: `v1.0.0`
+- Current `main`: stable local review workflow with documented compatibility for schemas, adapters, CLI commands, config, reports, exports, migrations, privacy defaults, and release smoke coverage
 - Runtime model: local CLI, local SQLite, stdout reports, local dashboard
 - Native Codex `codex exec --json` ingestion: implemented
 - Native Claude Code `stream-json` ingestion: implemented
@@ -23,5 +23,6 @@ It ingests post-hoc session artifacts, stores normalized events in local SQLite,
 ## Repository
 
 - Repo: https://github.com/DevenDucommun/agentops-workbench
-- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.6.0
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v1.0.0
+- Compatibility: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/COMPATIBILITY.md
 - README: https://github.com/DevenDucommun/agentops-workbench#readme

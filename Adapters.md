@@ -2,6 +2,8 @@
 
 AgentOps uses adapters to normalize source artifacts into the shared `agentops.event.v1` JSONL schema.
 
+The implemented adapter identifiers are stable in `v1.0.0`.
+
 ## Implemented
 
 - `agentops-jsonl`: canonical AgentOps JSONL

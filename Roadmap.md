@@ -4,8 +4,8 @@ Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/mai
 
 ## Current Status
 
-- Current public release: `v0.6.0`
-- Local CLI ingestion, SQLite storage, session inspection, reports, repo reports, dashboard, public-readiness scan, CI, and release smoke automation are implemented.
+- Current public release: `v1.0.0`
+- Local CLI ingestion, SQLite storage, session inspection, reports, repo reports, dashboard, public-readiness scan, CI, package/archive smoke, fresh-clone smoke, and release smoke automation are implemented.
 - Native Codex `codex exec --json` ingestion is implemented.
 - Native Claude Code `stream-json` ingestion is implemented.
 - Dashboard Markdown report export and specific evidence-claim checks are implemented.
@@ -16,9 +16,11 @@ Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/mai
 
 `v1.0.0` means the local review workflow is stable enough for external users to build habits and lightweight automation around it.
 
-Public contract candidates for 1.0:
+Stable public contracts in 1.0:
 
 - `agentops.event.v1` schema and compatibility policy
+- `agentops.export.v1` JSON export
+- `agentops.config.v1` local configuration
 - supported adapter names and documented input boundaries
 - CLI commands for ingest, sessions, inspect, report, repo-report, dashboard check, config validation, and publication scan
 - Markdown report structure
@@ -47,6 +49,8 @@ Delivered:
 
 - Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/6
 - Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/38
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.7.0
+- Status: complete
 
 Scope:
 
@@ -61,6 +65,8 @@ Scope:
 
 - Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/4
 - Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/40
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.8.0
+- Status: complete
 
 Scope:
 
@@ -75,6 +81,8 @@ Scope:
 
 - Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/8
 - Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/41
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.9.0
+- Status: complete
 
 Scope:
 
@@ -91,6 +99,8 @@ Scope:
 
 - Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/5
 - Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/39
+- Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v1.0.0
+- Status: complete
 
 Scope:
 
