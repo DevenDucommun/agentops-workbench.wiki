@@ -17,7 +17,7 @@ It ingests post-hoc session artifacts, stores normalized events in local SQLite,
 - [[CLI]]
 - [[Adapters]]
 - [[Privacy-and-Safety]]
-- [[Roadmap]]
+- [[Roadmap|Roadmap to 1.0]]
 - [[Packaging]]
 
 ## Repository

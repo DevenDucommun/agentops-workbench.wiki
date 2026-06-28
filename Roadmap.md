@@ -1,70 +1,111 @@
-# Roadmap
-
-## Current
-
-- Local CLI ingestion
-- SQLite-backed session store
-- Risk and evidence checks
-- Markdown session reports
-- Repo-aware reports
-- GitHub-ready PR comment Markdown
-- Session listing and inspection commands
-- Sanitized AgentOps JSONL export adapters for PAI, Claude Code, and Codex
-- Native Codex `codex exec --json` adapter
-- Native Claude Code `stream-json` adapter
-- Usage metadata reporting
-- Native Claude/Codex adapter research
-- Local dashboard foundation backed by SQLite
-- Dashboard MCP/tool usage map
-- Dashboard session search and adapter filtering
-- Release archive smoke automation
-- Package dry-run smoke
-
-## Next Candidates
-
-- Dashboard drilldowns beyond the first tool map
-- More risk/evidence rules
-- Publish decision for npm source package
-- Bun standalone binary spike
-
-## v0.5 Complete
-
-Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.5.0
-
-Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/3
-
-- https://github.com/DevenDucommun/agentops-workbench/issues/30
-- https://github.com/DevenDucommun/agentops-workbench/issues/31
-- https://github.com/DevenDucommun/agentops-workbench/issues/32
-
-## v0.4 Complete
-
-Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.4.0
-
-Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/2
-
-- https://github.com/DevenDucommun/agentops-workbench/issues/23
-- https://github.com/DevenDucommun/agentops-workbench/issues/24
-- https://github.com/DevenDucommun/agentops-workbench/issues/25
-- https://github.com/DevenDucommun/agentops-workbench/issues/26
-
-## v0.3 Complete
-
-Release: https://github.com/DevenDucommun/agentops-workbench/releases/tag/v0.3.0
-
-Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/1
-
-- https://github.com/DevenDucommun/agentops-workbench/issues/14
-- https://github.com/DevenDucommun/agentops-workbench/issues/15
-- https://github.com/DevenDucommun/agentops-workbench/issues/16
-- https://github.com/DevenDucommun/agentops-workbench/issues/17
-- https://github.com/DevenDucommun/agentops-workbench/issues/18
-
-## Non-Goals For Current Releases
-
-- Hosted SaaS
-- Multi-user auth
-- Deep semantic evals
-- Direct modification of agent behavior
+# Roadmap To 1.0
 
 Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/ROADMAP.md
+
+## Current Status
+
+- Current public release: `v0.5.0`
+- Local CLI ingestion, SQLite storage, session inspection, reports, repo reports, dashboard, public-readiness scan, CI, and release smoke automation are implemented.
+- Native Codex `codex exec --json` ingestion is implemented.
+- Native Claude Code `stream-json` ingestion is implemented.
+- PAI/KAI support is post-hoc and artifact-based. AgentOps does not read private PAI memory stores.
+- Raw Claude Code transcript-file parsing remains out of scope.
+
+## 1.0 Definition
+
+`v1.0.0` means the local review workflow is stable enough for external users to build habits and lightweight automation around it.
+
+Public contract candidates for 1.0:
+
+- `agentops.event.v1` schema and compatibility policy
+- supported adapter names and documented input boundaries
+- CLI commands for ingest, sessions, inspect, report, repo-report, dashboard check, config validation, and publication scan
+- Markdown report structure
+- configuration file shape
+- SQLite migration behavior
+- release validation steps
+
+## Release Ladder
+
+### v0.6.0: Roadmap, Capture, And Evidence Hardening
+
+- Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/7
+- Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/37
+
+Scope:
+
+- safe capture guide for Claude Code, Codex, and PAI/KAI-style post-hoc artifacts
+- dashboard Markdown report export
+- stronger checks for claimed tests, lint, typecheck, or build success without matching command evidence
+- report grouping improvements
+- generated-file and retry/loop detector decision
+- planning docs synchronized with the current public product
+
+### v0.7.0: Adapter, Privacy, And Config Hardening
+
+- Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/6
+- Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/38
+
+Scope:
+
+- schema-drift diagnostics for native Claude Code and Codex streams
+- fixture matrix for partial streams, malformed events, failed commands, permission-denied output, retries, and unsupported shapes
+- config validation and suppression guardrails
+- stronger redaction fixtures
+- large-session performance baseline
+- migration tests for older SQLite schemas
+
+### v0.8.0: Export And Standards
+
+- Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/4
+- Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/40
+
+Scope:
+
+- JSON export for sessions and repo reports
+- sanitized hook-envelope JSONL documentation
+- refreshed PAI/KAI post-hoc import docs
+- OpenTelemetry and GenAI semantic convention mapping notes
+- OTLP export spike with keep/defer decision
+- import/export compatibility tests
+
+### v0.9.0: Packaging, Dashboard Verification, And Release Automation
+
+- Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/8
+- Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/41
+
+Scope:
+
+- final npm source-package decision
+- align `package.json` `private` with packaging direction
+- packed tarball install smoke
+- package smoke in CI if stable
+- platform coverage decision
+- dashboard browser or screenshot smoke
+- report golden/snapshot tests
+- reusable release checklist template
+
+### v1.0.0: Stable Local Agent Review Tool
+
+- Milestone: https://github.com/DevenDucommun/agentops-workbench/milestone/5
+- Tracking issue: https://github.com/DevenDucommun/agentops-workbench/issues/39
+
+Scope:
+
+- schema, CLI, config, report, and adapter compatibility policies
+- migration verification from known pre-1.0 database schemas
+- finalized supported adapter matrix and unsupported transcript boundaries
+- release archive and package sanity checks
+- fresh clone demo under five minutes
+- final public privacy review
+- v1.0.0 release notes defining stable and experimental surfaces
+
+## Beyond 1.0
+
+- hosted service or team account model
+- multi-user auth
+- LLM-as-judge scoring
+- live agent control
+- direct private memory-store ingestion
+- raw Claude Code transcript-file parsing
+- binary distribution for users without Bun
