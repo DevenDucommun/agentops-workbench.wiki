@@ -13,7 +13,14 @@ AgentOps uses adapters to normalize source artifacts into the shared `agentops.e
 
 Claude Code and Codex support currently means normalized, sanitized AgentOps JSONL exports.
 
-Native runtime transcript parsing is planned, but not implemented yet.
+Native runtime parsing is planned, but not implemented yet.
+
+Current research recommendation:
+
+- Codex native target: `codex exec --json` captured JSONL.
+- Claude Code native target: `claude -p --output-format stream-json` captured JSONL.
+- Hook-based capture stays future work because it requires user trust review and active instrumentation.
+- Raw local transcript-file parsing stays experimental until synthetic fixtures and redaction checks prove it is safe.
 
 ## Inspect Detection
 
@@ -25,4 +32,5 @@ Native runtime transcript parsing is planned, but not implemented yet.
 Canonical repo docs:
 
 - https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/ADAPTER_STRATEGY.md
+- https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/NATIVE_ADAPTER_RESEARCH.md
 - https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/EVENT_SCHEMA.md
