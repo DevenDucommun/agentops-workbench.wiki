@@ -114,10 +114,22 @@ Scope:
 
 ## Beyond 1.0
 
+- See [[Roadmap-After-1.0]] for the active post-1.0 plan.
+- Canonical repo doc: https://github.com/DevenDucommun/agentops-workbench/blob/main/docs/ROADMAP_POST_1_0.md
+
+Planned milestones:
+
+- `v1.1.0`: real capture integrations
+- `v1.2.0`: decision dashboard
+- `v1.3.0`: quality gates and PR workflow
+- `v1.4.0`: distribution and adoption
+
+Still deferred:
+
 - hosted service or team account model
 - multi-user auth
 - LLM-as-judge scoring
 - live agent control
 - direct private memory-store ingestion
 - raw Claude Code transcript-file parsing
-- binary distribution for users without Bun
+- deep trace visualization comparable to a full observability platform
